@@ -1,4 +1,10 @@
 # heading 1
+Here is my text.
+
+| col1 | col2| col3 |
+--- | --- | ---
+
+
 
 
 
